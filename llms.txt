@@ -86,4 +86,4 @@ CEO: Maksim Mershiev.
 ## Languages
 
 The site is published in English, Portuguese, Spanish, Arabic, Afrikaans, Urdu, Turkish,
-German, French, Italian, Hindi, Japanese, Chinese and Greek.
+German, French, Italian, Hindi, Japanese, Chinese, Greek and Korean.

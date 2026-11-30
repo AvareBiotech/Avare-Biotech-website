@@ -152,7 +152,7 @@ CSS_ALL = CSS + "\n" + OVERRIDES + "\n" + LIGHT_THEME
 
 LEARN_SCRIPT = "https://script.google.com/macros/s/AKfycbwuKsYVg_3x3RbBnxY0RUlFjE4tldmErUWRddqPDXg4xQxsOqqT19wTeGsxRqcW5jyK/exec"
 RAW = "https://raw.githubusercontent.com/AvareBiotech/Avare-Biotech-website/main/assets/media"
-LANGS = [("en","EN"),("pt","PT"),("es","ES"),("ar","AR"),("af","AF"),("ur","UR"),("tr","TR"),("de","DE"),("fr","FR"),("it","IT"),("hi","HI"),("ja","JA"),("zh","ZH"),("el","EL")]
+LANGS = [("en","EN"),("pt","PT"),("es","ES"),("ar","AR"),("af","AF"),("ur","UR"),("tr","TR"),("de","DE"),("fr","FR"),("it","IT"),("hi","HI"),("ja","JA"),("zh","ZH"),("el","EL"),("ko","KO")]
 PROTO_EN = RAW+"/qa-protocols/02_Semen_QA_Protocol_Avare_Biotech_en.pdf"
 PROTO_PT = RAW+"/qa-protocols/01_Protocolo_QA_semen_Avare_Biotech_pt.pdf"
 FAQ = [
@@ -318,7 +318,7 @@ TRACKING = """<script>
 
 def build_page(a, others):
     slug=a["slug"]
-    _HL_LANGS=["en","pt","es","ar","af","ur","tr","de","fr","it","hi","ja","zh","el"]
+    _HL_LANGS=["en","pt","es","ar","af","ur","tr","de","fr","it","hi","ja","zh","el","ko"]
     def _hl_url(l): return "https://avareit.com/learn/"+slug if l=="en" else "https://avareit.com/"+l+"/learn/"+slug
     hreflang_block="\n".join('<link rel="alternate" hreflang="'+l+'" href="'+_hl_url(l)+'"/>' for l in _HL_LANGS)+'\n<link rel="alternate" hreflang="x-default" href="https://avareit.com/learn/'+slug+'"/>'
     _url="https://avareit.com/learn/"+slug

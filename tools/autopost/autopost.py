@@ -157,8 +157,8 @@ def pdf_name_in_folder(slug, content_dir='/tmp/content'):
 def pdf_in_folder(slug, content_dir='/tmp/content'):
     return pdf_name_in_folder(slug, content_dir) is not None
 
-LANG_LABELS={'en':'English','pt':'Português','es':'Español','ar':'العربية','fr':'Français','de':'Deutsch','it':'Italiano','tr':'Türkçe','ur':'اردو','hi':'हिन्दी','ru':'Русский','af':'Afrikaans','ja':'日本語','zh':'中文','el':'Ελληνικά'}
-LANG_ORDER=['en','pt','es','ar','af','ur','tr','de','fr','it','hi','ja','zh','el']
+LANG_LABELS={'en':'English','pt':'Português','es':'Español','ar':'العربية','fr':'Français','de':'Deutsch','it':'Italiano','tr':'Türkçe','ur':'اردو','hi':'हिन्दी','ru':'Русский','af':'Afrikaans','ja':'日本語','zh':'中文','el':'Ελληνικά','ko':'한국어'}
+LANG_ORDER=['en','pt','es','ar','af','ur','tr','de','fr','it','hi','ja','zh','el','ko']
 ATTACH_PREFIX='attach-'   # так помечаются вложения-гугл-таблицы в папке «На публикацию»
 
 def _lang_files(slug, content_dir, ext, magic=None, prefix=None):
@@ -355,7 +355,7 @@ def insert_card(landing_html, a):
     card=build_card(a)
     return landing_html.replace(GRID_MARK, GRID_MARK+'\n  '+card, 1), 'added'
 
-SITEMAP_LANGS=['en','pt','es','ar','af','ur','tr','de','fr','it','hi','ja','zh','el']
+SITEMAP_LANGS=['en','pt','es','ar','af','ur','tr','de','fr','it','hi','ja','zh','el','ko']
 def _sm_url(lang, path):
     return 'https://avareit.com/'+path if lang=='en' else 'https://avareit.com/'+lang+'/'+path
 def update_sitemap(xml, slug):

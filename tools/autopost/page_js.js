@@ -9,7 +9,7 @@
 
   /* lang switcher */
   var seg=(location.pathname.split("/").filter(Boolean)[0]||"").toLowerCase();
-  var codes=["en","pt","es","ar","af","ur","tr","de","fr","it","ru","hi","ja","zh","el"];
+  var codes=["en","pt","es","ar","af","ur","tr","de","fr","it","ru","hi","ja","zh","el","ko"];
   var cur=codes.indexOf(seg)>=0?seg:"en";
   var tgl=$("#langToggle");
   if(tgl){var codeEl=tgl.querySelector(".av-lang__code"); if(codeEl){codeEl.textContent=cur.toUpperCase();} else if(tgl.firstChild){tgl.firstChild.nodeValue=cur.toUpperCase()+" ";}}
