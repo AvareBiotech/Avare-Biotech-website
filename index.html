@@ -951,6 +951,11 @@ a { text-decoration: none; }
 @media (min-width: 1400px) and (max-width: 1679px) {
   .av-hero__card-inner { max-width: 55% !important; }
 }
+/* Wide screens: the horse hero image is almost square, so keep text and image apart */
+@media (min-width: 1680px) {
+  .av-hero__card-inner { max-width: 55% !important; }
+  .av-hero__microscope { max-width: 40% !important; }
+}
 @media (max-width: 640px) {
   .av-sub { white-space: normal !important; }
 }
