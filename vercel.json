@@ -1,4 +1,28 @@
 {
+  "redirects": [
+    {
+      "source": "/referal",
+      "has": [{ "type": "query", "key": "ref", "value": "(?<ref>.*)" }],
+      "destination": "/referral?ref=:ref",
+      "statusCode": 301
+    },
+    {
+      "source": "/referal",
+      "destination": "/referral",
+      "statusCode": 301
+    },
+    {
+      "source": "/:lang(pt|es|ar|af|ur|tr|de|fr|it|hi|ja|zh|el|ko)/referal",
+      "has": [{ "type": "query", "key": "ref", "value": "(?<ref>.*)" }],
+      "destination": "/:lang/referral?ref=:ref",
+      "statusCode": 301
+    },
+    {
+      "source": "/:lang(pt|es|ar|af|ur|tr|de|fr|it|hi|ja|zh|el|ko)/referal",
+      "destination": "/:lang/referral",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
     {
       "source": "/_next/:path*",
@@ -13,8 +37,8 @@
       "destination": "/partner/index.html"
     },
     {
-      "source": "/referal",
-      "destination": "/referal/index.html"
+      "source": "/referral",
+      "destination": "/referral/index.html"
     },
     {
       "source": "/privacy-policy",
