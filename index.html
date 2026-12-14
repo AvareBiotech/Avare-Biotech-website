@@ -952,12 +952,8 @@ a { text-decoration: none; }
   .av-hero__card-inner { max-width: 55% !important; }
 }
 /* SCREEN 2: "It starts with semen quality." */
-.av-start { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 64px); align-items: start; padding: clamp(60px, 7vw, 120px) clamp(24px, 5vw, 96px) 0; font-family: 'Satoshi', sans-serif; }
-.av-start__text { display: flex; flex-direction: column; gap: clamp(16px, 1.6vw, 24px); }
-.av-start__lead { font-size: clamp(20px, 2.2vw, 32px); font-weight: 500; line-height: 1.25; color: #F6F6F6; }
-.av-start__note { font-size: clamp(16px, 1.3vw, 20px); line-height: 1.5; color: rgba(246,246,246,0.65); }
-@media (max-width: 960px) { .av-start { grid-template-columns: 1fr; } }
-@media (max-width: 640px) { .av-start { padding: 60px 16px 40px; } }
+.av-start__card { max-width: 860px; margin: 0 auto; padding: clamp(40px, 5vw, 72px) clamp(20px, 4vw, 64px) !important; text-align: center; }
+.av-start__card p { position: relative; z-index: 1; margin: 0; font-size: clamp(22px, 3vw, 36px); font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; color: #F6F6F6; text-wrap: balance; }
 /* Wide screens: the horse hero image is almost square, so keep text and image apart */
 @media (min-width: 1680px) {
   .av-hero__card-inner { max-width: 55% !important; }
@@ -1347,11 +1343,13 @@ function avFetchRates(cb){fetch('https://api.exchangerate-api.com/v4/latest/USD'
       </div>
     </div>
   </section>
-  <section class="av-start" id="start">
-    <h2 class="av__title av__title--gradient av-start__title">It starts with semen quality.</h2>
-    <div class="av-start__text">
-      <p class="av-start__lead">MAKSA turns a smartphone and existing microscope into a field semen analysis tool.</p>
-      <p class="av-start__note">Every analysis becomes part of the record connecting a semen batch to what happens in the field.</p>
+  <section class="av-test av-start" id="start">
+    <div class="av-test__header">
+      <h2 class="av-test__title">It starts with semen quality</h2>
+      <p class="av-test__desc">Every analysis becomes part of the record connecting a semen batch to what happens in the field</p>
+    </div>
+    <div class="av-pricing__card av-pricing__card--featured av-start__card">
+      <p>MAKSA turns a smartphone and existing microscope into a field semen analysis tool</p>
     </div>
   </section>
 </div>
