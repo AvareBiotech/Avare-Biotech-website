@@ -1,6 +1,6 @@
 ---
 title: How to Evaluate Bovine Semen in the Field: A Step-by-Step Protocol
-category: Guide
+category: Protocol
 date: 2026-07-25
 ---
 
