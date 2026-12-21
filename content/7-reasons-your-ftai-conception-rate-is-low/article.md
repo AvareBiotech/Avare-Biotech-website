@@ -1,6 +1,6 @@
 ---
 title: 7 Reasons Your FTAI Conception Rate Is Low (and What to Do)
-category: Guide
+category: Articles
 date: 2026-07-28
 ---
 

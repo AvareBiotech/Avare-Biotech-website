@@ -1,6 +1,6 @@
 ---
 title: 10 Artificial Insemination Mistakes That Kill Your Conception Rate
-category: Guide
+category: Articles
 date: 2026-07-08
 ---
 

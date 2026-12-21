@@ -1,6 +1,6 @@
 ---
 title: Sperm Motility: Parameters, Evaluation, and Field Standards
-category: Guide
+category: Articles
 date: 2026-07-17
 ---
 

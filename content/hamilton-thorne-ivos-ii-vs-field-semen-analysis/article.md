@@ -1,6 +1,6 @@
 ---
 title: Hamilton Thorne IVOS II vs Field Semen Analysis: A Practical Comparison
-category: Guide
+category: Articles
 date: 2026-07-17
 ---
 
