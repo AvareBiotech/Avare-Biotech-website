@@ -35,6 +35,15 @@ def _alt_from_name(fn):
     base=_re.sub(r'^(cover|img\d+)[-_]?', '', base)
     return base.replace('-', ' ').replace('_', ' ').strip()
 
+BYLINE=re.compile(r'^By ([A-Z][^,]{2,60}), ([^,]{2,80}), Avare\s*Bio\s*[Tt]ech\.?$')
+
+def short_desc(t):
+    """Описание до 155 знаков: целыми предложениями, иначе по границе слова."""
+    if len(t)<=155: return t
+    t=t[:156]
+    m=re.match(r'^.{80,}[.?!](?=\s)', t)
+    return m.group(0) if m else re.sub(r'[,;:]$','',re.sub(r'\s+\S*$','',t))
+
 def parse_md(path, slug, content_dir=None):
     _files=_file_map(content_dir, slug)
     def _imgsrc(name, base):
@@ -94,17 +103,22 @@ def parse_md(path, slug, content_dir=None):
             cur['blocks'].append(('p', t))
         i+=1
     flush_ul(); flush_tbl(); push()
-    # описание: из fm или первый параграф
-    desc=fm.get('description','')
-    if not desc:
-        for s in sections:
-            for b in s['blocks']:
-                if b[0]=='p': desc=b[1][:155]; break
-            if desc: break
+    # описание: из fm или первый параграф; строка «By Имя, должность, Avare Biotech» — это автор
+    desc=fm.get('description',''); author=None; seen=0
+    for s in sections:
+        for b in s['blocks']:
+            if b[0]!='p': continue
+            txt=b[1].replace('*','').strip(); seen+=1
+            by=BYLINE.match(txt)
+            if by:
+                if seen<=3 and not author: author={'name':by.group(1),'jobTitle':by.group(2)}
+                continue
+            if not desc: desc=short_desc(txt)
+        if seen>=3 and desc: break
     cat=fm.get('category','Guide'); label,tagc=CAT_MAP.get(cat.lower(),(cat,'tag-guide'))
     return {
         'slug':slug,'title':fm.get('title',slug),'description':desc,
-        'datePublished':fm.get('date','2026-01-01'),
+        'datePublished':fm.get('date','2026-01-01'),'author':author,
         'coverImage':cover_src,
         'categoryLabel':label,'tagClass':tagc,'content':sections,
         'downloadTitle':fm.get('title',slug),
@@ -315,6 +329,19 @@ def build_card(a):
       '  </div>\n  ')
 
 GRID_MARK='<div class="cards-grid" id="grid">'
+def update_item_list(landing_html):
+    """Список статей в разметке schema.org на /learn = карточки на странице, в том же порядке."""
+    m=re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', landing_html)
+    if not m: return landing_html
+    try: data=json.loads(m.group(1))
+    except ValueError: return landing_html
+    lst=next((o for o in data if o.get('@type')=='ItemList'), None) if isinstance(data,list) else None
+    if lst is None: return landing_html
+    lst['itemListElement']=[{'@type':'ListItem','position':i+1,'url':'https://avareit.com/learn/'+c['slug'],'name':c['title']}
+                            for i,c in enumerate(parse_landing_cards(landing_html, None))]
+    ld=json.dumps(data, ensure_ascii=False, separators=(',',':')).replace('<','\\u003c')
+    return landing_html[:m.start(1)]+ld+landing_html[m.end(1):]
+
 def _card_span(landing_html, slug):
     """Границы блока <div class="card" ...> ... </div> нужной статьи, с учётом вложенности."""
     import re as _re
@@ -514,7 +541,7 @@ def publish(slug, repo='/tmp/repo', content_dir='/tmp/content'):
     page=NS['build_page'](a, others)
     os.makedirs(repo+'/learn/'+slug, exist_ok=True)
     open(repo+'/learn/'+slug+'/index.html','w',encoding='utf-8').write(page)
-    land2,added=insert_card(land,a); open(repo+'/learn/index.html','w',encoding='utf-8').write(land2)
+    land2,added=insert_card(land,a); land2=update_item_list(land2); open(repo+'/learn/index.html','w',encoding='utf-8').write(land2)
     rebuilt=rebuild_carousels(repo, content_dir)   # чтобы новая статья появилась в каруселях СТАРЫХ страниц
     sm=open(repo+'/sitemap.xml',encoding='utf-8').read()
     sm2,smadded=update_sitemap(sm,slug); open(repo+'/sitemap.xml','w',encoding='utf-8').write(sm2)

@@ -323,16 +323,19 @@ def build_page(a, others):
     def _hl_url(l): return "https://avareit.com/learn/"+slug if l=="en" else "https://avareit.com/"+l+"/learn/"+slug
     hreflang_block="\n".join('<link rel="alternate" hreflang="'+l+'" href="'+_hl_url(l)+'"/>' for l in _HL_LANGS)+'\n<link rel="alternate" hreflang="x-default" href="https://avareit.com/learn/'+slug+'"/>'
     _url="https://avareit.com/learn/"+slug
-    _logo={"@type":"ImageObject","url":RAW+"/images/fav.png"}
-    _org={"@type":"Organization","name":"Avare Biotech Inc.","url":"https://avareit.com","logo":_logo}
+    _org={"@type":"Organization","@id":"https://avareit.com/#organization","name":"Avare Biotech","url":"https://avareit.com/",
+          "logo":{"@type":"ImageObject","url":"https://avareit.com/assets/media/images/49.png"}}
+    # автор из строки «By Имя, должность, Avare Biotech»; если её нет, автор — компания
+    _by=a.get("author")
+    _author={"@type":"Person","name":_by["name"],"jobTitle":_by["jobTitle"],"worksFor":_org} if _by else _org
     _schema=[
       {"@context":"https://schema.org","@type":"TechArticle","headline":a["title"],
        "description":a.get("description",""),"image":[a["coverImage"]],"inLanguage":"en",
        "datePublished":a["datePublished"],"dateModified":a["datePublished"],
-       "author":_org,"publisher":_org,
+       "author":_author,"publisher":_org,
        "mainEntityOfPage":{"@type":"WebPage","@id":_url}},
       {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-       {"@type":"ListItem","position":1,"name":"Home","item":"https://avareit.com"},
+       {"@type":"ListItem","position":1,"name":"Home","item":"https://avareit.com/"},
        {"@type":"ListItem","position":2,"name":"Knowledge Base","item":"https://avareit.com/learn"},
        {"@type":"ListItem","position":3,"name":a["title"],"item":_url}]}
     ]
