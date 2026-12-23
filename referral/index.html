@@ -24,6 +24,7 @@
   })(window, document, "clarity", "script", "wi97i4lcbh");
 })();
 </script>
+<script src="/assets/avare-source.js"></script>
 <!-- Microsoft Clarity -->
 <!-- Google tag (gtag.js) -->
 <meta charset="UTF-8">
@@ -239,7 +240,7 @@
     <!-- FORM -->
     <form class="form" id="accessForm">
       <input type="hidden" name="referred_by" id="f_ref" value="">
-      <div style="position:absolute;left:-9999px;opacity:0;" aria-hidden="true">
+      <div style="position:absolute;left:0;clip-path:inset(50%);opacity:0;" aria-hidden="true">
         <input type="text" name="website" tabindex="-1" autocomplete="off" value="">
       </div>
 
@@ -470,6 +471,8 @@ function setLang(lang) {
     var data = Object.fromEntries(new FormData(form));
     delete data.website;
     data.type = 'access_form';
+    if (window.avSource) Object.assign(data, avSource());
+    if (window.avLeadSent) avLeadSent('referral');
 
     var img = new Image();
     img.onload = img.onerror = function() {

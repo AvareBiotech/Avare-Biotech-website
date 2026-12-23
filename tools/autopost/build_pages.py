@@ -314,7 +314,8 @@ TRACKING = """<script>
     y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
   })(window, document, "clarity", "script", "wi97i4lcbh");
 })();
-</script>"""
+</script>
+<script src="/assets/avare-source.js"></script>"""
 
 def build_page(a, others):
     slug=a["slug"]

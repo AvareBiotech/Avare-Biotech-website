@@ -47,7 +47,7 @@
     var inp=$("#"+prefix+"Email");var email=(inp.value||"").trim();
     if(!email||email.indexOf("@")<0){alert("Please enter a valid email.");return;}
     var btn=document.querySelector('[data-submit="'+prefix+'"]');if(btn)btn.disabled=true;
-    try{fetch(SCRIPT+"?"+new URLSearchParams({type:"learn_subscribe",email:email}).toString(),{method:"GET",mode:"no-cors"});}catch(e){}
+    if(window.avLeadSent)avLeadSent("learn");try{fetch(SCRIPT+"?"+new URLSearchParams({type:"learn_subscribe",email:email}).toString()+(window.avSourceQuery?avSourceQuery():""),{method:"GET",mode:"no-cors"});}catch(e){}
     setTimeout(function(){
       localStorage.setItem("learn_subscribed","1");subscribed=true;setLock();showState(prefix);
       var s=$("#"+prefix+"Success");var single=s?s.getAttribute("data-single"):"";

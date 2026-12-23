@@ -33,6 +33,18 @@
       "destination": "/learn/:slug/index.html"
     },
     {
+      "source": "/farmers",
+      "destination": "/farmers/index.html"
+    },
+    {
+      "source": "/government",
+      "destination": "/government/index.html"
+    },
+    {
+      "source": "/research",
+      "destination": "/research/index.html"
+    },
+    {
       "source": "/partner",
       "destination": "/partner/index.html"
     },

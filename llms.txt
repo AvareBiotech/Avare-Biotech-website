@@ -1,89 +1,99 @@
-# Avare Biotech — MAKSA
+# Avare Biotech
 
-> MAKSA (Mobile Assisted Key Semen Analysis) is a smartphone application that analyses
-> livestock semen quality using an ordinary bright-field microscope instead of a laboratory
-> analyser. Built by Avare Biotech, a company registered in Delaware, United States.
-> A result in 30–60 seconds, in the field, with no additional hardware.
+> Avare Biotech builds data infrastructure from semen to pregnancy: it connects semen quality,
+> field use and reproductive outcomes. For genetics companies, bull studs and AI centers.
+> Its app MAKSA (Mobile Assisted Key Semen Analysis) runs semen analysis on a smartphone and
+> an ordinary bright-field microscope. Avare Biotech is registered in Delaware, United States.
 
-Last updated: 2026-10-26
+Last updated: 2026-12-23
 
-## What MAKSA does
+## What works today
 
-- Measures total motility, progressive motility and concentration from a 3–5 second video
-  taken through a standard bright-field microscope at 100–200x magnification.
-- Produces a timestamped PDF report and retains the source video as evidence.
-- Runs on a smartphone the user already owns. No CASA slides, no laboratory, no new hardware.
-- Species validated: cattle, horses, camels, sheep, goats.
+- Semen analysis on a smartphone and a microscope: total motility, progressive motility and
+  concentration, from about three seconds of video at 100–200x magnification.
+- Result in 30–60 seconds, in the field, including post-thaw checks.
+- A timestamped PDF report, with the source video kept as evidence.
+- No proprietary hardware and no proprietary consumables.
+
+## In development
+
+- Batch traceability: development is complete, and the company dashboard is in alpha testing in
+  Brazil. It links a batch ID to the pregnancy result. It is not generally available yet.
+- Concentration: validation is in progress. Motility is the validated parameter.
+- Milk-based extender: motility analysis without fluorescence is in research and development.
 
 ## What MAKSA does not do
 
-- It does not measure morphology. Morphology accounts for a large share of Breeding
-  Soundness Examination failures, so MAKSA is a screening and decision-support tool, not a
-  replacement for a full BSE or for laboratory CASA.
-- It works with bright-field microscopes only. Phase-contrast microscopes are not compatible.
-- The veterinarian's judgement and classification stay with the veterinarian. MAKSA supplies
-  the measurement, not the verdict.
+- It does not measure morphology, so it does not replace a full Breeding Soundness Examination.
+- It works with bright-field microscopes only. Phase contrast microscopes are not compatible.
+- It supplies a measurement. The clinical decision stays with the veterinarian.
+
+## Species
+
+- Tested: cattle, horses, sheep, goats and camels. Calibrated: cattle.
+- New species can be added through partner-funded datasets and research programs.
+
+## Evidence
+
+- Progressive motility against an AndroScope reference: r = 0.95 (bovine, n = 10).
+  Preliminary benchmark at an external lab in Texas. This is a correlation, not an accuracy
+  percentage and not proof of equivalence with laboratory CASA.
+- 500,000+ annotated cells from field optics since 2022.
+- 1,000+ analyses in 20+ countries (product use as of September 29, 2026).
+- An enterprise evaluation was completed with the Brazilian operation of a global genetics company.
+- Patent pending technology (U.S. provisional patent application filed).
 
 ## Who it is for
 
-Veterinarians working in the field, artificial insemination centres, bull studs, breeding
-stations, universities and teaching hospitals, cooperatives and farmers.
-
-## Figures
-
-- Correlation with CASA on motility: r > 0.90
-- 500,000+ labelled cells in the training set since 2022
-- 1,000+ field analyses across 10+ countries
-- 120+ veterinarians using the application
-- Result in 30–60 seconds
-- No investment in equipment beyond a smartphone and a standard microscope
+- Genetics companies, bull studs and AI centers: a record for every batch, from lab to field.
+- Farms and ranches: a semen check before insemination.
+- Governments: traceability for national breeding programs.
+- Veterinarians and technicians: an objective record for field and breeding soundness work.
+- Research partners: calibration of the analysis engine for new species.
 
 ## Pricing
 
 International (USD):
 
-- Community — free. Unlimited analyses, total motility only.
-- Pro — $119 per vet per month billed annually ($1,428 per year), or $149 month to month.
-  90-day BSE Season Pass: $399. Includes progressive motility, concentration, unwatermarked
-  reports and full history. One vet, up to two devices.
-- Organization — $99 per vet per month billed annually, minimum three vets (from $3,564 per
-  year). Technicians are free. Adds dashboard, user roles, audit trail, data export and SLA
-  support.
-- Production centres and bull studs — site licence, unlimited operators, priced per location.
+- Community: free, with no time limit. Unlimited analyses, total motility only.
+- Pro: $119 per user per month billed annually ($1,428 per year), or $149 month to month.
+  90-day BSE Season Pass: $399. Adds progressive motility, concentration, unwatermarked reports
+  and full history. One veterinarian, up to two devices.
+- Organization: $99 per operator per month billed annually, minimum three operators (from $3,564
+  per year). Adds a dashboard, user roles, audit trail, data export and SLA support.
+- Genetics companies and bull studs: annual license, priced by number of operators.
 
 Brazil (BRL):
 
-- Individual — R$ 2,990 per year (R$ 2,691 paid via PIX). One user, up to two devices.
-- Corporate — R$ 1,794 per licence, minimum 200 licences. Volume discounts: 10–49 licences
-  −20%, 50–199 −30%, 200+ −40%.
-- International card payments in Brazil are subject to the 3.5% IOF tax.
-
-Free trial: 30 days of full access with unlimited analyses.
-
-## Company
-
-Avare Biotech. Founded 2022. Registered in Delaware, United States.
-CEO: Maksim Mershiev.
+- Individual: R$ 2,990 per year (R$ 2,691 paid via PIX). One user, up to two devices.
+- Corporate, per license, from 10 operators: 10–49 R$ 2,392, 50–199 R$ 2,093, 200+ R$ 1,794.
+- International payments are subject to the 3.5% IOF tax.
 
 ## Links
 
-- Home and product overview: https://avareit.com/
-- MAKSA product section: https://avareit.com/#maksa
+- Home: https://avareit.com/
+- For farmers: https://avareit.com/farmers
+- For governments: https://avareit.com/government
+- Research: https://avareit.com/research
 - Pricing: https://avareit.com/#pricing
-- Knowledge base and field resources: https://avareit.com/learn
-- Partner and distributor programme: https://avareit.com/partner
+- Documentation: https://avareit.com/docs/
+- Learn, articles on semen handling and analysis: https://avareit.com/learn
+- Partner program: https://avareit.com/partner
+- Men's Health, a separate direction: https://health.avareit.com/
 - Privacy policy: https://avareit.com/privacy-policy
 - Terms of use: https://avareit.com/terms-of-use
 - iOS app: https://apps.apple.com/ae/app/avare-biotech/id6744607449
 - Android app: https://play.google.com/store/apps/details?id=com.biotech.app.android
 
-## Contact
+## Company and contact
 
+- CEO and co-founder: Maksim Mershiev
 - Email: m.mershiev@avareit.com
 - Phone: +1 713 584 9584
 - WhatsApp (Brazil): +55 16 98168-0717
+- Book a call: https://scheduler.zoom.us/maksim-mershiev/30-min-meeting
 
 ## Languages
 
-The site is published in English, Portuguese, Spanish, Arabic, Afrikaans, Urdu, Turkish,
-German, French, Italian, Hindi, Japanese, Chinese, Greek and Korean.
+The website is published in English, Portuguese, Spanish, Arabic, Afrikaans, Urdu, Turkish,
+German, French, Italian, Hindi, Japanese, Chinese, Greek and Korean. English is the original.

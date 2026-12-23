@@ -24,6 +24,7 @@
   })(window, document, "clarity", "script", "wi97i4lcbh");
 })();
 </script>
+<script src="/assets/avare-source.js"></script>
 <meta charset="UTF-8"/>
 <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/AvareBiotech/Avare-Biotech-website/main/assets/media/images/fav.png"/>
 <meta name="description" content="Free articles, guides, and protocols for veterinarians, AI technicians, and farm managers. Learn about semen storage, handling, and analysis best practices."/>
@@ -1241,7 +1242,7 @@ function unlockForm(formId,btn){
   var email=form.querySelector('input[type="email"]').value.trim();
   if(!email||!email.includes('@')){alert('Please enter a valid email.');return;}
   btn.disabled=true;
-  fetch(LEARN_SCRIPT+'?'+new URLSearchParams({type:'learn_subscribe',email:email}).toString(),{method:'GET',mode:'no-cors'}).catch(function(){});
+  if(window.avLeadSent)avLeadSent('learn');fetch(LEARN_SCRIPT+'?'+new URLSearchParams({type:'learn_subscribe',email:email}).toString()+(window.avSourceQuery?avSourceQuery():""),{method:'GET',mode:'no-cors'}).catch(function(){});
   setTimeout(function(){
     saveAndUnlock();
     var overlay=form.closest('.modal-overlay');
@@ -1265,7 +1266,7 @@ function handleSubscribe(btn){
   if(!email||!email.includes('@')){alert('Please enter a valid email.');return;}
   input.value='';
   btn.disabled=true;
-  try{fetch(LEARN_SCRIPT+'?'+new URLSearchParams({type:'learn_subscribe',email:email}).toString(),{method:'GET',mode:'no-cors'});}catch(e){}
+  if(window.avLeadSent)avLeadSent('learn');try{fetch(LEARN_SCRIPT+'?'+new URLSearchParams({type:'learn_subscribe',email:email}).toString()+(window.avSourceQuery?avSourceQuery():""),{method:'GET',mode:'no-cors'});}catch(e){}
   saveAndUnlock();
   var subscribe=btn.closest('.subscribe');
   if(subscribe){
@@ -1278,7 +1279,7 @@ function handleSubscribeBottom(btn){
   if(!email||!email.includes('@')){alert('Please enter a valid email.');return;}
   input.value='';
   btn.disabled=true;
-  try{fetch(LEARN_SCRIPT+'?'+new URLSearchParams({type:'learn_subscribe',email:email}).toString(),{method:'GET',mode:'no-cors'});}catch(e){}
+  if(window.avLeadSent)avLeadSent('learn');try{fetch(LEARN_SCRIPT+'?'+new URLSearchParams({type:'learn_subscribe',email:email}).toString()+(window.avSourceQuery?avSourceQuery():""),{method:'GET',mode:'no-cors'});}catch(e){}
   saveAndUnlock();
   var section=btn.closest('.bottom-subscribe');
   if(section){

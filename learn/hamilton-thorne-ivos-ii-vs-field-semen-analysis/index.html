@@ -26,6 +26,7 @@
   })(window, document, "clarity", "script", "wi97i4lcbh");
 })();
 </script>
+<script src="/assets/avare-source.js"></script>
 <title>Hamilton Thorne IVOS II vs Field Semen Analysis: A Practical Comparison — Avare Biotech</title>
 <meta name="description" content="If you run a bull stud, an AI center, or a field breeding program, you already know semen quality drives everything downstream. What most ROI conversations"/>
 <link rel="canonical" href="https://avareit.com/learn/hamilton-thorne-ivos-ii-vs-field-semen-analysis"/>
@@ -1084,7 +1085,7 @@ html.light .learn-card-dl{background:#FFFFFF !important;color:#1A1A1A !important
     var inp=$("#"+prefix+"Email");var email=(inp.value||"").trim();
     if(!email||email.indexOf("@")<0){alert("Please enter a valid email.");return;}
     var btn=document.querySelector('[data-submit="'+prefix+'"]');if(btn)btn.disabled=true;
-    try{fetch(SCRIPT+"?"+new URLSearchParams({type:"learn_subscribe",email:email}).toString(),{method:"GET",mode:"no-cors"});}catch(e){}
+    if(window.avLeadSent)avLeadSent("learn");try{fetch(SCRIPT+"?"+new URLSearchParams({type:"learn_subscribe",email:email}).toString()+(window.avSourceQuery?avSourceQuery():""),{method:"GET",mode:"no-cors"});}catch(e){}
     setTimeout(function(){
       localStorage.setItem("learn_subscribed","1");subscribed=true;setLock();showState(prefix);
       var s=$("#"+prefix+"Success");var single=s?s.getAttribute("data-single"):"";
