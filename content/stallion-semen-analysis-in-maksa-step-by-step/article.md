@@ -156,7 +156,7 @@ The full Semen QA Protocol (PDF) and the same protocol as a web page have the co
 **Why is concentration different from my other instrument?** Start with preparation: dilution entered correctly, the sample mixed before drawing, the same drop and coverslip, and 5 fields from the centre. Then compare both methods on the same sample with the Semen QA Protocol. Different methods measure in different ways, so always note which one a number came from.
 **What extender should I use for the analysis sample?** Not a milk-based one for now: support for it in MAKSA is still in development. Your doses can stay in the extender you normally use.
 ## Start your first analysis
-Download the Avare Biotech app from the App Store or Google Play and start a 30-day free trial. Prepare your first sample with this guide, record 5 fields, and compare the result with the method you trust. If something looks off, send us the videos and we'll help you work out why.
+Download the Avare Biotech app from the App Store or Google Play and start free, with no time limit. Prepare your first sample with this guide, record 5 fields, and compare the result with the method you trust. If something looks off, send us the videos and we'll help you work out why.
 ## Sources
 - World Health Organization. WHO laboratory manual for the examination and processing of human semen, 5th ed. (2010), Box 2.4 and section 2.4.2; 6th ed. (2021), section 2.4.3. who.int
 - British Equine Veterinary Association. Artificial insemination in equine reproduction: guidance, Appendix 6. beva.org.uk

@@ -34,7 +34,7 @@ That is the leak a lab system cannot reach and a manual field guess cannot measu
 
 | Factor | Manual field evaluation | Hamilton Thorne IVOS II (lab CASA) | MAKSA by Avare BioTech (field) |
 | --- | --- | --- | --- |
-| Objectivity | Subjective, 30-60% variability reported | Objective tracking, removes observer bias | Objective motility, validated at r greater than 0.90 vs. CASA |
+| Objectivity | Subjective, 30-60% variability reported | Objective tracking, removes observer bias | Objective motility, r = 0.95 vs. AndroScope (bovine, n = 10, preliminary) |
 | Where it works | Anywhere | Central lab only | Anywhere, on a smartphone |
 | Parameters | Motility %, concentration, rough morphology | 20+ including full kinematics and morphometry | Motility and progressive motility (concentration in development) |
 | Equipment cost | Microscope plus heated stage | Benchtop CASA system (major capital) | Microscope you already have plus smartphone, about $1 per test |
@@ -66,9 +66,9 @@ For a lab, the IVOS II ROI story is about throughput and certification. For the 
 ## Where MAKSA stands today
  [img4]
 
-Straight facts, no inflation. MAKSA is a veterinary tool, built for animal reproduction, not for human use. It is early. We have run over 1,000 field tests across 10-plus countries, and the app updates roughly once a month based on what technicians report back.
+Straight facts, no inflation. MAKSA is a veterinary tool, built for animal reproduction, not for human use. It is early. We have run over 1,000 analyses across 20-plus countries, and the app updates roughly once a month based on what technicians report back.
 
-It is validated at r greater than 0.90 against laboratory CASA for motility and progressive motility, across five species: bovine, equine, ovine, caprine, and camel. Concentration measurement works but is not yet accurate enough to trust as a finished feature, so we do not present it as one. It is in active development. The work is backed by the Al-Maktoum Family Office.
+In a preliminary benchmark at an external lab in Texas, progressive motility correlated with an AndroScope reference at r = 0.95 (bovine, n = 10). It has been tested on five species: bovine, equine, ovine, caprine, and camel, and is calibrated for cattle. Concentration measurement works but is not yet accurate enough to trust as a finished feature, so we do not present it as one. It is in active development. The work is backed by the Al-Maktoum Family Office.
 
 MAKSA runs on a microscope you already have plus a smartphone. A simple phone mount at the eyepiece gives steadier footage and better tracking results than holding the phone by hand.
 

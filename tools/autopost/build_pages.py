@@ -156,16 +156,16 @@ LANGS = [("en","EN"),("pt","PT"),("es","ES"),("ar","AR"),("af","AF"),("ur","UR")
 PROTO_EN = RAW+"/qa-protocols/02_Semen_QA_Protocol_Avare_Biotech_en.pdf"
 PROTO_PT = RAW+"/qa-protocols/01_Protocolo_QA_semen_Avare_Biotech_pt.pdf"
 FAQ = [
- ("What is MAKSA?","MAKSA (Mobile Assisted Key Semen Analysis) is a smartphone app that analyzes livestock semen quality using AI. It measures total motility, progressive motility, and concentration without expensive CASA equipment."),
- ("How accurate is MAKSA compared to CASA?","MAKSA achieves a correlation of r > 0.90 with traditional CASA systems, validated across 500K+ labeled cells over 3 years of R&D."),
+ ("What is MAKSA?","MAKSA (Mobile Assisted Key Semen Analysis) is a smartphone app that analyzes livestock semen quality using AI. It measures total motility, progressive motility and concentration. Morphology is not measured."),
+ ("How accurate is MAKSA compared to CASA?","In a preliminary benchmark at an external lab in Texas, progressive motility correlated with an AndroScope reference at r = 0.95 (bovine, n = 10). This is a correlation, not an accuracy percentage."),
  ("What equipment do I need?","You only need a smartphone and a basic microscope. No servers, no expensive hardware, no consumables required."),
- ("Which species are supported?","MAKSA is validated for 5 species: cattle, horses, sheep, goats, and camels."),
- ("Is there a free trial?","Yes, we offer 10 free tests to get started. Contact us for a demo and early adopter discounts of up to 50% off."),
+ ("Which species are supported?","Five species tested: cattle, horses, sheep, goats and camels. Cattle calibrated."),
+ ("Is there a free trial?","Yes. MAKSA is free, with no time limit and unlimited analyses. Total motility is free. Progressive motility and concentration come with Pro."),
  ("Which microscopes are compatible with MAKSA?","Any standard bright-field microscope at 100-200x magnification. Phase contrast microscopes are not compatible."),
  ("What affects the accuracy of results?","Video quality is the key factor. Unstable footage, incorrect magnification, or wrong dilution factor reduce accuracy."),
  ("Can MAKSA be used for post-thaw semen checks?","Yes, MAKSA delivers results in 30-60 seconds right in the field."),
  ("I already evaluate semen under a microscope - why do I need MAKSA?","Subjective evaluation is not reproducible. MAKSA generates a timestamped PDF report that protects you in any dispute."),
- ("How accurate is concentration measurement?","Motility is the primary indicator - MAKSA measures it with r > 0.90 correlation vs CASA."),
+ ("How accurate is concentration measurement?","Motility is the validated parameter. Concentration validation is in progress."),
  ("We already have CASA - why would we need this?","MAKSA goes where CASA can't - into the field, onto the farm, to technicians without lab infrastructure."),
 ]
 

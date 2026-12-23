@@ -51,7 +51,7 @@ This is where you turn the visual guess into an objective number. MAKSA reads mo
 - The app returns motility and progressive motility. Compare the progressive number against your 30 percent threshold.
 - Log the result against the bull, the batch, the date, and the conditions, so a bad reading later points you to the cause.
 
-A few honest notes. MAKSA is a veterinary tool, for animal reproduction, not for human use. It reads motility and progressive motility, validated at r greater than 0.90 against laboratory CASA equipment across five species: bovine, equine, ovine, caprine, and camel. Concentration measurement is still in development, so it is not presented as a finished feature. It costs about a dollar per test. It will not replace a certification lab, and it does not try to. What it does is give the field technician a number where there used to be only a guess.
+A few honest notes. MAKSA is a veterinary tool, for animal reproduction, not for human use. It reads motility and progressive motility. In a preliminary benchmark at an external lab in Texas, progressive motility correlated with an AndroScope reference at r = 0.95 (bovine, n = 10). It has been tested on five species: bovine, equine, ovine, caprine, and camel, and is calibrated for cattle. Concentration measurement is still in development, so it is not presented as a finished feature. Analyses are unlimited. It will not replace a certification lab, and it does not try to. What it does is give the field technician a number where there used to be only a guess.
 
 [img3]
 ## Reading the result: what the number tells you
@@ -75,10 +75,10 @@ Field evaluation is not about second-guessing the central. It is about protectin
 
 **How long after thawing can I use a semen dose?** Use it within about 30 minutes of thawing. Progressive motility falls with time, dropping from roughly 43 percent at 30 minutes to around 32 percent at 2 hours in one CASA study. Thaw only what you will use quickly, and never leave thawed straws sitting.
 
-**Can a smartphone really measure semen motility accurately?** For motility and progressive motility, yes. MAKSA reads both from a microscope and a smartphone and is validated at r greater than 0.90 against laboratory CASA equipment. A phone mount at the eyepiece improves results. Concentration is still in development, so it is not presented as a finished feature, and the tool does not replace a certification lab. For a field motility check, it gives a number instead of a guess.
+**Can a smartphone really measure semen motility accurately?** For motility and progressive motility, yes. MAKSA reads both from a microscope and a smartphone. In a preliminary benchmark at an external lab in Texas, progressive motility correlated with an AndroScope reference at r = 0.95 (bovine, n = 10). A phone mount at the eyepiece improves results. Concentration is still in development, so it is not presented as a finished feature, and the tool does not replace a certification lab. For a field motility check, it gives a number instead of a guess.
 
 **What equipment do I need for field semen evaluation?** A microscope with a warming stage set to 37 degrees, ideally phase contrast, with 10x and 40x objectives. A thaw water bath and thermometer. Warmed slides, coverslips, and pipettes, all held at 37 to 39 degrees. Warmed extender for dilution. A smartphone with a mount if you are using MAKSA for an objective reading.
 ## Get the field checklist
 This protocol works best on paper, at the chute, not on a screen you have to scroll. We made a one-page version built to be laminated and kept in the field kit. Pre-check, visual assessment, and MAKSA steps, on a single page you can wipe clean and reuse.
 
-Download the field checklist, the protocol behind 1,000+ field tests across 10+ countries, at avateit.com. Free, built for field technicians and autonomo vets, and made to live in your bag, not your inbox.
+Download the field checklist, the protocol behind 1,000+ analyses across 20+ countries, at avateit.com. Free, built for field technicians and autonomo vets, and made to live in your bag, not your inbox.
