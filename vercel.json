@@ -71,6 +71,26 @@
     {
       "source": "/pvip_terms_of_use",
       "destination": "/terms-of-use-pvip/index.html"
+    },
+    {
+      "source": "/docs",
+      "destination": "/documentation/index.html"
+    },
+    {
+      "source": "/docs/",
+      "destination": "/documentation/index.html"
+    },
+    {
+      "source": "/docs/:file(.*\\.[A-Za-z0-9_]+)",
+      "destination": "/documentation/:file"
+    },
+    {
+      "source": "/docs/:page*/",
+      "destination": "/documentation/:page*/index.html"
+    },
+    {
+      "source": "/docs/:page*",
+      "destination": "/documentation/:page*/index.html"
     }
   ]
 }
