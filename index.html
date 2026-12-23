@@ -1614,6 +1614,9 @@ body:has(.av-docs) .av-pill .av-pill__home{background:transparent!important;box-
 .av-tz__collab{max-width:900px;margin:32px auto 0;padding:0 16px;font-size:var(--fs-body);line-height:1.6;color:rgba(246,246,246,.62);text-align:center}
 .av-tz__collab b{color:#F6F6F6}
 .av-tz__about{max-width:760px;margin:0 auto 18px;font-size:var(--fs-body);line-height:1.6;color:rgba(246,246,246,.6)}
+/* menu sits between the logo and the button, never over them; script below fits the text size */
+@media(min-width:1200px){.av-nav{gap:16px}.av-nav .av-pill{position:static;left:auto;transform:none;flex:0 0 auto;max-width:none!important}.av-nav .av-pill > a{font-size:var(--nav-fs,clamp(12.5px,1.02vw,18px))!important;transition:background .15s,color .15s!important}
+.av-nav--burger .av-pill,.av-nav--burger > .av-book{display:none!important}.av-nav--burger .av-burger{display:flex!important}}
 </style>
 <div class="av">
   <nav class="av-nav">
@@ -3010,4 +3013,8 @@ try{localStorage.setItem('av_lang',(typeof naydaLang==='function')?naydaLang():'
 </script>
 
 
+<script>(function(){var n=document.querySelector('.av-nav'),p=n&&n.querySelector('.av-pill');if(!p)return;
+function over(){var s=getComputedStyle(n),room=n.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight),used=0,k=0;[].forEach.call(n.children,function(e){var w=e.getBoundingClientRect().width;if(w){used+=w;k++}});return used+16*(k-1)>room+1}
+function fit(){n.classList.remove('av-nav--burger');n.style.removeProperty('--nav-fs');if(window.innerWidth<1200)return;var f=parseFloat(getComputedStyle(p.querySelector('a')).fontSize);while(over()&&f>12){f=Math.max(12,f-.5);n.style.setProperty('--nav-fs',f+'px')}if(over())n.classList.add('av-nav--burger')}
+fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();</script>
 
