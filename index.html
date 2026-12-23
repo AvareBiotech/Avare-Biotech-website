@@ -10,6 +10,7 @@
   }catch(e){}
   if(document.cookie.indexOf('av_internal=1')>-1) return;
   if(!/(^|\.)avareit\.com$/.test(location.hostname)) return;
+  if(!/(^|\.)avareit\.com$/.test(location.hostname)) return;
   var s=document.createElement('script'); s.async=1;
   s.src='https://www.googletagmanager.com/gtag/js?id=G-H6T6GPHFGS';
   document.head.appendChild(s);
@@ -1411,9 +1412,9 @@ section.av-test,section.av-why,#maksa,#pricing,#avMqWrap,#team,#contacts{padding
 .tz-fhero .av-stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));width:auto!important;max-width:none!important;margin:clamp(32px,4vw,56px) 0 0!important;padding:0!important;gap:0;left:auto!important;right:auto!important;transform:none!important}
 .tz-fhero .av-stats .av-sep{display:none}
 .av-hero.tz-fhero{padding-bottom:0!important;margin-bottom:0!important}.tz-fhero .av-hero__card{padding-bottom:calc(var(--sec-g) / 2)!important;margin-bottom:0!important;min-height:0!important;height:auto!important}.tz-fhero .av-hero__card-inner{min-height:0!important}
-.tz-fhero .av-stat{text-align:center;padding:0 12px;border-left:1px solid rgba(246,246,246,.12);min-width:0}
-.tz-fhero .av-stat:first-of-type{border-left:0}
-@media(max-width:860px){.tz-fhero .av-stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.tz-fhero .av-stat:nth-of-type(3){border-left:0}}
+.tz-fhero .av-stat{text-align:center;padding:0 12px;border-inline-start:1px solid rgba(246,246,246,.12);min-width:0}
+.tz-fhero .av-stat:first-of-type{border-inline-start:0}
+@media(max-width:860px){.tz-fhero .av-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:0!important;align-items:stretch!important}.tz-fhero .av-stat{width:auto!important;padding:20px 10px!important;border:0 solid rgba(246,246,246,.12)!important}.tz-fhero .av-stat:nth-child(-n+3){border-bottom-width:1px!important}.tz-fhero .av-stat:nth-child(4n+3){border-inline-start-width:1px!important}}
 .av-start__card>*{position:relative;z-index:2}
 .av-start__card .tz-lead{width:100%;max-width:560px;margin:clamp(16px,2vw,24px) auto 0}
 .av-start__card .tz-lead .av-lead{width:100%}
