@@ -11,7 +11,14 @@ def inline(t):
     t=E(t)
     t=re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t)
     t=re.sub(r'(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)', r'<em>\1</em>', t)
+    # ссылки: [текст](https://…) или [текст](/learn/…); чужие сайты открываются в новой вкладке
+    t=re.sub(r'\[([^\[\]]+)\]\((https://[^\s()]+|/[^\s()]*)\)', _link, t)
     return t
+
+def _link(m):
+    text,url=m.group(1),m.group(2)
+    own=(url.startswith('/') and not url.startswith('//')) or re.match(r'https://avareit\.com(/|$)', url)
+    return '<a href="'+url+'" style="color:var(--accent);text-decoration:underline"'+('' if own else ' target="_blank" rel="noopener"')+'>'+text+'</a>'
 
 IMG_RE = r'^(cover|img\d+)([-_][a-z0-9_-]+)?\.(jpg|jpeg|png|webp|avif)$'
 
@@ -108,7 +115,7 @@ def parse_md(path, slug, content_dir=None):
     for s in sections:
         for b in s['blocks']:
             if b[0]!='p': continue
-            txt=b[1].replace('*','').strip(); seen+=1
+            txt=re.sub(r'\[([^\[\]]+)\]\([^()\s]*\)', r'\1', b[1]).replace('*','').strip(); seen+=1
             by=BYLINE.match(txt)
             if by:
                 if seen<=3 and not author: author={'name':by.group(1),'jobTitle':by.group(2)}

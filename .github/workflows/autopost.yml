@@ -33,5 +33,5 @@ jobs:
             echo "Нет изменений для коммита"
           else
             git commit -m "Autopost: build articles [skip ci]"
-            git push
+            for i in 1 2 3; do git push && exit 0; git pull --rebase; done; exit 1
           fi
