@@ -82,3 +82,4 @@ Field evaluation is not about second-guessing the central. It is about protectin
 This protocol works best on paper, at the chute, not on a screen you have to scroll. We made a one-page version built to be laminated and kept in the field kit. Pre-check, visual assessment, and MAKSA steps, on a single page you can wipe clean and reuse.
 
 Download the field checklist, the protocol behind 1,000+ analyses across 20+ countries, at avateit.com. Free, built for field technicians and autonomo vets, and made to live in your bag, not your inbox.
+
