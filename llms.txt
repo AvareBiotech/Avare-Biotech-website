@@ -72,7 +72,7 @@ Brazil (BRL):
 ## Links
 
 - Home: https://avareit.com/
-- Avare Platform, a web dashboard for companies, coming soon (in testing in Brazil): https://avareit.com/platform
+- MAKSA Web, a web dashboard for companies, coming soon (in testing in Brazil): https://avareit.com/platform
 - For farmers: https://avareit.com/farmers
 - For governments: https://avareit.com/government
 - Research: https://avareit.com/research
