@@ -1330,8 +1330,16 @@ function avFetchRates(cb){fetch('https://api.exchangerate-api.com/v4/latest/USD'
 .av-test .tz-phone__note{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;font-size:13px;color:rgba(246,246,246,.5);text-align:center}
 .av-test .tz-phone--shot{padding:8px;width:min(290px,100%)}
 .av-test .tz-phone--shot img{display:block;width:100%;height:auto;border-radius:32px}
-.tz-fhero__lead+.tz-cta--hero,.av-hero .av-hero__card-inner .tz-fhero__lead+.tz-cta--hero{margin-top:16px!important}
-.av-hero__card-inner:has(.tz-fhero__lead+.tz-cta--hero) .av-lead{margin-bottom:0!important}
+.tz-hrow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;width:100%;max-width:min(100%,48vw)}
+.tz-hrow .tz-fhero__lead{flex:1 1 300px!important;min-width:0;margin-top:0}
+.tz-hrow--wide .tz-fhero__lead{flex-basis:320px!important}
+@media(min-width:641px){html body .av-hero .tz-hrow--wide :is(.av-lead__btn,.avp2-btn){padding-left:18px!important;padding-right:18px!important}html body .av-hero .tz-hrow--wide .av-lead__input{padding-left:16px!important;padding-right:8px!important}}
+.av-hero .av-hero__card-inner .tz-hrow .tz-cta--hero{flex:none;margin:0!important}
+.tz-hrow .av-lead{margin-bottom:0!important}
+.tz-hrow:has(.av-lead__done:not([hidden])){flex-direction:column}
+.tz-hrow:has(.av-lead__done:not([hidden])) .tz-fhero__lead{flex:none!important}
+@media(max-width:899.98px),(max-width:1199.98px) and (orientation:portrait){.tz-hrow{max-width:680px}}
+@media(max-width:640px){.tz-hrow{flex-direction:column;align-items:stretch}.tz-hrow .tz-fhero__lead{flex:none!important}}
 @media(min-width:1200px) and (max-width:1399.98px){.av-hero:has(.av-hero__scene) .av-hero__card-inner>.av-sub{max-width:500px}}
 /* record: timeline beside the screen */
 .av-test .tz-rec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,4vw,64px);align-items:center}
