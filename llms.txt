@@ -17,8 +17,8 @@ Last updated: 2026-12-23
 
 ## In development
 
-- Batch traceability: development is complete, and the company dashboard is in alpha testing in
-  Brazil. It links a batch ID to the pregnancy result. It is not generally available yet.
+- Batch traceability: in alpha testing. First field tests of the company dashboard are planned in
+  Brazil for 2027. Linking a batch to its pregnancy result is planned. It is not generally available yet.
 - Concentration: validation is in progress. Motility is the validated parameter.
 - Milk-based extender: motility analysis without fluorescence is in research and development.
 
@@ -72,7 +72,7 @@ Brazil (BRL):
 ## Links
 
 - Home: https://avareit.com/
-- MAKSA Web, a web dashboard for companies, coming soon (in testing in Brazil): https://avareit.com/platform
+- MAKSA Web, a web dashboard for companies, coming soon (first field tests planned in Brazil for 2027): https://avareit.com/platform
 - For farmers: https://avareit.com/farmers
 - For governments: https://avareit.com/government
 - Research: https://avareit.com/research
