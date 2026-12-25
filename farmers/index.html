@@ -1328,8 +1328,11 @@ function avFetchRates(cb){fetch('https://api.exchangerate-api.com/v4/latest/USD'
 .tz-app__rows b{font-size:14px;font-weight:700}
 .av-test .tz-app__btn{background:#5C5C5C;color:#fff;border-radius:10px;text-align:center;padding:10px;font-size:13px;font-weight:600}
 .av-test .tz-phone__note{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;font-size:13px;color:rgba(246,246,246,.5);text-align:center}
-.av-test .tz-phone--shot{padding:8px;width:min(320px,100%)}
-.av-test .tz-phone--shot img{display:block;width:100%;border-radius:32px}
+.av-test .tz-phone--shot{padding:8px;width:min(290px,100%)}
+.av-test .tz-phone--shot img{display:block;width:100%;height:auto;border-radius:32px}
+.tz-fhero__lead+.tz-cta--hero,.av-hero .av-hero__card-inner .tz-fhero__lead+.tz-cta--hero{margin-top:16px!important}
+.av-hero__card-inner:has(.tz-fhero__lead+.tz-cta--hero) .av-lead{margin-bottom:0!important}
+@media(min-width:1200px) and (max-width:1399.98px){.av-hero:has(.av-hero__scene) .av-hero__card-inner>.av-sub{max-width:500px}}
 /* record: timeline beside the screen */
 .av-test .tz-rec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,4vw,64px);align-items:center}
 .av-test .tz-lap{display:block;width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
@@ -1993,7 +1996,7 @@ document.addEventListener('click', function(e) {
               <a href="/assets/media/demo-test-video/IMG_9327.MP4" download class="av-lead__video"><svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" style="flex-shrink:0"><path d="M8 5v14l11-7z"/></svg>Sample 4</a>
             </div>
           </div>
-        </div></div></div></section><script>(function(){var b=document.getElementById('avLeadFBtn');if(!b)return;b.addEventListener('click',function(){var v=document.getElementById('avLeadFEmail').value.trim();var err=document.getElementById('avLeadFErr');if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){if(err)err.hidden=false;return}if(err)err.hidden=true;document.getElementById('avLeadEmail').value=v;document.getElementById('avLeadBtn').click();setTimeout(function(){var d=document.getElementById('avLeadDone'),f=document.getElementById('avLeadFDone');if(d&&f&&!d.hidden){f.innerHTML=d.innerHTML;f.hidden=false;document.getElementById('avLeadFForm').style.display='none'}},700)})})();</script></div><div class="av-video-overlay" id="avVideoOverlay">
+        </div><script>document.addEventListener('DOMContentLoaded',function(){var g=function(i){return document.getElementById(i)},k='avLeadF',b=g(k+'Btn'),e=g(k+'Email'),er=g(k+'Err'),d=g(k+'Done'),md=g('avLeadDone');if(!b||!md)return;function open(){if(md.hidden||!d.hidden)return;d.hidden=false;g(k+'Form').style.display='none';er.hidden=true}new MutationObserver(open).observe(md,{attributes:true,attributeFilter:['hidden']});function send(){var v=e.value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){e.classList.add('av-error');er.hidden=false;e.focus();return}e.classList.remove('av-error');er.hidden=true;b.disabled=true;g('avLeadHp').value=g(k+'Hp').value;g('avLeadEmail').value=v;g('avLeadBtn').click();open()}b.addEventListener('click',send);e.addEventListener('keydown',function(x){if(x.key==='Enter'){x.preventDefault();send()}})});</script></div></div></section></div><div class="av-video-overlay" id="avVideoOverlay">
   <div class="av-video-popup">
     <button class="av-video-close" id="avVideoClose">&#10005;</button>
     <div class="av-video-title" id="avVideoTitle">Video Instruction</div>
