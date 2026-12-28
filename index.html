@@ -1644,6 +1644,9 @@ body:has(.av-docs) .av-pill .av-pill__home{background:transparent!important;box-
 /* menu sits between the logo and the button, never over them; script below fits the text size */
 @media(min-width:1200px){.av-nav{gap:16px}.av-nav .av-pill{position:static;left:auto;transform:none;flex:0 0 auto;max-width:none!important}.av-nav .av-pill > a{font-size:var(--nav-fs,clamp(12.5px,1.02vw,18px))!important;transition:background .15s,color .15s!important}
 .av-nav--burger .av-pill,.av-nav--burger > .av-book{display:none!important}.av-nav--burger .av-burger{display:flex!important}}
+.av-nav.av-nav--two{gap:16px}.av-nav.av-nav--two > .av-burger{display:none!important}.av-nav.av-nav--two > .av-book{display:inline-flex!important}
+.av-nav.av-nav--two .av-pill{display:flex!important;position:relative!important;left:auto!important;transform:none!important;flex:0 0 auto;flex-wrap:wrap;justify-content:center;align-content:center;gap:0!important;box-sizing:border-box;width:var(--nav-w)!important;max-width:none!important;height:auto!important;min-height:0;padding:3px 8px!important;padding-inline-end:calc(8px + var(--nav-lang,64px))!important}
+.av-nav.av-nav--two .av-pill > a{font-size:var(--nav-fs)!important;line-height:1.2!important;padding:4px 7px!important}.av-nav.av-nav--three .av-pill > a{padding:2px 6px!important}@media(max-width:1199.98px){.av-nav.av-nav--two > .av-book .av-book__icon{display:none}.av-nav.av-nav--two > .av-book{padding:10px 14px!important;font-size:14px}.av-nav.av-nav--two{padding-left:24px;padding-right:24px}}.av-nav.av-nav--two .av-pill > span{display:none!important}.av-nav.av-nav--two .av-pill > .av-lang{position:absolute;inset-inline-end:8px;top:50%;transform:translateY(-50%)}
 @media(min-width:1200px) and (max-width:1365.98px){.av-nav .av-pill > a{padding-left:4px!important;padding-right:4px!important}}
 @media(min-width:1200px) and (max-width:1279.98px){.av-nav .av-pill > a{padding-left:3px!important;padding-right:3px!important}}
 </style>
@@ -3070,6 +3073,16 @@ try{localStorage.setItem('av_lang',(typeof naydaLang==='function')?naydaLang():'
 
 <script>(function(){var n=document.querySelector('.av-nav'),p=n&&n.querySelector('.av-pill');if(!p)return;
 function over(){var s=getComputedStyle(n),room=n.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight),used=0,k=0;[].forEach.call(n.children,function(e){var w=e.getBoundingClientRect().width;if(w){used+=w;k++}});return used+16*(k-1)>room+1}
-function fit(){n.classList.remove('av-nav--burger');n.style.removeProperty('--nav-fs');if(window.innerWidth<1200)return;var f=parseFloat(getComputedStyle(p.querySelector('a')).fontSize);while(over()&&f>12){f=Math.max(12,f-.5);n.style.setProperty('--nav-fs',f+'px')}if(over())n.classList.add('av-nav--burger')}
+// 28.12: long menus (other languages, browser zoom) go to two rows on a computer; the burger is for phones and tablets only
+var mq=window.matchMedia('(hover:hover) and (pointer:fine)'),L=p.querySelector('.av-lang');
+function rows(){var t=[];[].forEach.call(p.children,function(e){if(e.tagName!=='A')return;var y=e.offsetTop;if(!t.some(function(v){return Math.abs(v-y)<6}))t.push(y)});return t.length}
+function two(){return lay(2,Math.min(16,Math.max(13.5,window.innerWidth*.0102)),12)||lay(3,13,11)}
+function lay(R,F,M){n.classList.add('av-nav--two');n.classList.toggle('av-nav--three',R>2);var s=getComputedStyle(n),room=n.clientWidth-parseFloat(s.paddingLeft)-parseFloat(s.paddingRight)-32;[].forEach.call(n.children,function(e){if(e!==p)room-=e.getBoundingClientRect().width});
+p.style.setProperty('--nav-lang',Math.ceil(L.getBoundingClientRect().width+14)+'px');
+for(var f=F;f>=M;f-=.5){n.style.setProperty('--nav-fs',f+'px');for(var w=Math.min(420,room);w<=room;w+=8){p.style.setProperty('--nav-w',w+'px');if(rows()<=R&&p.scrollWidth<=p.clientWidth+1)return true}}return false}
+function fit(){n.classList.remove('av-nav--burger','av-nav--two','av-nav--three');n.style.removeProperty('--nav-fs');p.style.removeProperty('--nav-w');var W=window.innerWidth;if(W<1200&&!(W>=1000&&mq.matches))return;
+if(W>=1200){var f=parseFloat(getComputedStyle(p.querySelector('a')).fontSize);while(over()&&f>12){f=Math.max(12,f-.5);n.style.setProperty('--nav-fs',f+'px')}if(!over())return;n.style.removeProperty('--nav-fs')}
+if(!two()){n.classList.remove('av-nav--two','av-nav--three');if(W>=1200)n.classList.add('av-nav--burger')}}
+if(window.MutationObserver){var q=0;new MutationObserver(function(){if(q)return;q=1;requestAnimationFrame(function(){q=0;fit()})}).observe(n,{childList:true,characterData:true,subtree:true})}
 fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();</script>
 
