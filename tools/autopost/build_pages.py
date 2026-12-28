@@ -464,6 +464,7 @@ def build_page(a, others):
           <div class="av-footer-main__links">
             <a href="https://api.whatsapp.com/send/?phone=17135849584&text&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="av-footer-main__link">Contact Support</a>
             <a href="/docs" target="_blank" rel="noopener" class="av-footer-main__link">Documentation</a>
+            <a href="/community" class="av-footer-main__link">WhatsApp community</a>
           </div></div>
       </div>
     </div>

@@ -663,6 +663,336 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/platform"/>
   </url>
   <url>
+    <loc>https://avareit.com/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/pt/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/es/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/ar/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/af/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/ur/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/tr/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/de/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/fr/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/it/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/hi/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/ja/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/zh/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/el/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
+    <loc>https://avareit.com/ko/community</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://avareit.com/community"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://avareit.com/pt/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://avareit.com/es/community"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://avareit.com/ar/community"/>
+    <xhtml:link rel="alternate" hreflang="af" href="https://avareit.com/af/community"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://avareit.com/ur/community"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://avareit.com/tr/community"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://avareit.com/de/community"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://avareit.com/fr/community"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://avareit.com/it/community"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://avareit.com/hi/community"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://avareit.com/ja/community"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://avareit.com/zh/community"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://avareit.com/el/community"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://avareit.com/ko/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avareit.com/community"/>
+  </url>
+  <url>
     <loc>https://avareit.com/farmers</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>

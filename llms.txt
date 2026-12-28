@@ -5,7 +5,7 @@
 > Its app MAKSA (Mobile Assisted Key Semen Analysis) runs semen analysis on a smartphone and
 > an ordinary bright-field microscope. Avare Biotech is registered in Delaware, United States.
 
-Last updated: 2026-12-23
+Last updated: 2026-12-28
 
 ## What works today
 
@@ -80,6 +80,7 @@ Brazil (BRL):
 - Documentation: https://avareit.com/docs/
 - Learn, articles on semen handling and analysis: https://avareit.com/learn
 - Partner program: https://avareit.com/partner
+- WhatsApp community on semen quality, free to join: https://avareit.com/community
 - Men's Health, a separate direction: https://health.avareit.com/
 - Privacy policy: https://avareit.com/privacy-policy
 - Terms of use: https://avareit.com/terms-of-use

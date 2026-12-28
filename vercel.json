@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/community/join",
+      "destination": "https://chat.whatsapp.com/LN4bAkbbZyABIK6ZoKua4h",
+      "statusCode": 302
+    },
+    {
       "source": "/referal",
       "has": [{ "type": "query", "key": "ref", "value": "(?<ref>.*)" }],
       "destination": "/referral?ref=:ref",
