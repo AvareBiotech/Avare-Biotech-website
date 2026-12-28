@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/community/join",
-      "destination": "https://chat.whatsapp.com/LN4bAkbbZyABIK6ZoKua4h",
+      "destination": "/community",
       "statusCode": 302
     },
     {

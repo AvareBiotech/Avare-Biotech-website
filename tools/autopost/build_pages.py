@@ -403,6 +403,7 @@ def build_page(a, others):
     <div class="learn-nav-pill" id="navPill">
       <a href="/"><svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M12 2.1L1 12h3v9h7v-6h2v6h7v-9h3L12 2.1z"></path></svg>Home</a>
       <a href="/learn" class="nav-kb">Knowledge Base</a>
+      <a href="/community">Community</a>
       <a href="/#contacts">Contacts</a>
       <span class="sep"></span>
       <div class="av-lang" id="avLang" translate="no">
